@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #f1f1f1;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #1f1f2e;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 3px solid #5865F2;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #5865F2;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: #b9bbbe;
+    margin-bottom: 1.5rem;
+}
+
+/* Tombol Invite Discord */
+.btn-discord {
+    display: inline-block;
+    background-color: #5865F2;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-discord:hover {
+    background-color: #4752C4;
+    transform: translateY(-2px);
+}
+
+.container {
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    flex: 1;
+}
+
+/* Styling Aturan Kos */
+.rules-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.rule-card {
+    background: #1e1f22;
+    padding: 1.2rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #5865F2;
+}
+
+.rule-card h3 {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.rule-card p {
+    color: #dcddde;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+code {
+    background-color: #2b2d31;
+    color: #00aff4;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.88rem;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #2f3136;
+    margin: 2.5rem 0;
+}
+
+/* Styling Section Widget */
+.discord-section {
+    background: #1e1f22;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.discord-section h3 {
+    margin-bottom: 1rem;
+    color: #ffffff;
+    border-bottom: 1px solid #3f4147;
+    padding-bottom: 0.5rem;
+}
+
+iframe {
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1f1f2e;
+    color: #72767d;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
